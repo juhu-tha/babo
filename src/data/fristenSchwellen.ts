@@ -390,7 +390,7 @@ export const FRISTEN_SCHWELLEN: readonly FristSchwelle[] = [
   {
     id: 'GEBTYP_E_REFERENTENENTWURF', vorschrift: 'Gebäudetyp E (Entwurf eines Gesetzes zur Regelung des gesetzlichen Basisstandards im BGB)', fundstelle: 'Referentenentwurf BMJV/BMWSB',
     bezeichnung: 'Datum des Referentenentwurfs (Stellungnahmen bis 09.11.2026)', wert: '2026-10-26', einheit: 'Datum',
-    quelle: 'https://www.mtrlegal.com/gebaeudetyp-e-referentenentwurf-zum-basisstandard/', stand: STAND,
+    quelle: 'https://www.mtrlegal.com/magazin/gebaeudetyp-e-referentenentwurf-zum-basisstandard/', stand: STAND,
     erkennung: { anker: String.raw`${A.gebtyp}|BGB-Bauvertragsrecht|Basisstandard`, familie: 'refe', muster: [String.raw`Referentenentwurf\w*\s*vom\s*{D}`, String.raw`seit\s*{D}\s*in der Anhörung`] },
   },
 ];
